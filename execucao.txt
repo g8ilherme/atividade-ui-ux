@@ -1,0 +1,29 @@
+L01 | esperado=true | observado=true | PASSOU
+L02 | esperado=null | observado=null | PASSOU
+L03 | esperado=true | observado=true | PASSOU
+L04 | esperado=3 | observado=0 | FALHOU
+L05 | esperado=false | observado=true | FALHOU
+L06 | esperado= | observado=Pessoa Teste | FALHOU
+L07 | esperado=false | observado=false | PASSOU
+L-conexao | esperado=false | observado=false | PASSOU
+L-statement | esperado=false | observado=false | PASSOU
+L-query | esperado=false | observado=false | PASSOU
+L-next | esperado=false | observado=false | PASSOU
+L-nome | esperado=false | observado=false | PASSOU
+L08 | esperado=false | observado=true | FALHOU
+R01 | esperado=true | observado=true | PASSOU
+R02 | esperado=3 | observado=3 | PASSOU
+R03 | esperado=false | observado=false | PASSOU
+R04 | esperado= | observado= | PASSOU
+R05 | esperado=false | observado=false | PASSOU
+R06 | esperado=false | observado=false | PASSOU
+R07 | esperado=false | observado=false | PASSOU
+R08 | esperado=false | observado=false | PASSOU
+R09 | esperado=true | observado=true | PASSOU
+R-conexao | esperado=SQLException | observado=SQLException | PASSOU
+R-statement | esperado=SQLException | observado=SQLException | PASSOU
+R-query | esperado=SQLException | observado=SQLException | PASSOU
+R-next | esperado=SQLException | observado=SQLException | PASSOU
+R-nome | esperado=SQLException | observado=SQLException | PASSOU
+R10 | esperado=2 | observado=2 | PASSOU
+TOTAL=28 FALHAS=4 (falhas do legado sao esperadas na demonstracao)
